@@ -4,3 +4,4 @@ tags={
 }
 name="AmericanJuggernaut"
 supported_version="1.20.2.1"
+picture="beautifulthumbnail.png"
