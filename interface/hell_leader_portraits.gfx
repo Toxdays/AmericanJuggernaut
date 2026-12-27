@@ -1,0 +1,7 @@
+spriteTypes = {
+
+	spriteType = {
+		name = GFX_ALA_American_Juggernaut_default
+		texturefile = gfx/leaders/ALA/american_juggernaut_default.dds
+	}
+}

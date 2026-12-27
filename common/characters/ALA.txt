@@ -1,0 +1,14 @@
+characters = {
+	ALA_American_Juggernaut = {
+		name = ALA_American_Juggernaut
+		portraits = {
+			civilian = {
+				large = GFX_ALA_American_Juggernaut_default
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { descendant_of_jefferson }
+		}
+	}
+}
