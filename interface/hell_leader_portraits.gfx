@@ -4,4 +4,8 @@ spriteTypes = {
 		name = GFX_ALA_American_Juggernaut_default
 		texturefile = gfx/leaders/ALA/american_juggernaut_default.dds
 	}
+	spriteType = {
+		name = GFX_Right_Wing_Politics
+		texturefile = gfx/interface/ideas/idea_right_wing_politics.dds
+	}
 }

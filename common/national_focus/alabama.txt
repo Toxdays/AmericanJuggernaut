@@ -1,0 +1,95 @@
+focus_tree = {
+	id = alabama
+
+	country = {
+		base = 0
+		modifier = {
+			add = 10
+			tag = ala
+		}
+	}
+
+	focus = {
+		id = ALA_focus_1
+		icon = GFX_focus_generic_improve_the_administration
+		x = 20
+		y = 0
+		cost = 2
+		completion_reward = {
+			add_political_power = 200
+			add_ideas = { ALA_jeffersonian_democracy }
+		}
+	}
+
+	focus = {
+		id = ALA_focus_2
+		icon = GFX_focus_generic_improve_the_administration
+		x = 20
+		y = 1
+		cost = 2
+		prerequisite = { focus = ALA_focus_1 }
+		
+		
+
+		completion_reward = {
+			recruit_character = ALA_Right_Wing_Politics
+
+		}
+	}
+
+	
+	focus = {
+		id = ALA_focus_3
+		icon = GFX_focus_generic_improve_the_administration
+		x = 20
+		y = 2
+		cost = 2
+		prerequisite = { focus = ALA_focus_2 }
+		
+		
+
+		completion_reward = {
+			add_political_power = 200
+
+		}	
+	}
+		
+	focus = {
+		id = ALA_focus_4
+		icon = GFX_focus_generic_improve_the_administration
+		x = 16
+		y = 3
+		cost = 2
+		prerequisite = { focus = ALA_focus_3 }
+		mutually_exclusive = { focus = ALA_focus_5 }
+		
+
+		completion_reward = {
+			add_political_power = 200
+
+		}	
+	}
+
+	focus = {
+		id = ALA_focus_5
+		icon = GFX_focus_generic_improve_the_administration
+		x = 24
+		y = 3
+		cost = 2
+		prerequisite = { focus = ALA_focus_3 }
+		mutually_exclusive = { focus = ALA_focus_4 }
+		
+
+		completion_reward = {
+			add_political_power = 200
+
+		}	
+	}
+
+	
+
+
+	
+
+
+}

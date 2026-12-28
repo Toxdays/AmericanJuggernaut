@@ -11,4 +11,17 @@ characters = {
 			traits = { descendant_of_jefferson }
 		}
 	}
+	ALA_Right_Wing_Politics = {
+		name = ALA_Right_Wing_Politics
+		portraits = {
+			civilian = {
+				small = GFX_Right_Wing_Politics
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ALA_Right_Wing_Politics
+			traits = { embodiment_of_right_wing_politics }
+		}
+	}
 }

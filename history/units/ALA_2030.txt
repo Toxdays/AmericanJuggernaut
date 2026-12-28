@@ -20,10 +20,9 @@ division_template = {
 units = {
 	division = {
 		name = "Juggernaut Legion"
-		location = 367
 		division_template = "Juggernaut Division"
+		location = 7480
 		start_experience_factor = 1
 		start_equipment_factor = 1
-		start_manpower_factor = 1
 	}
 }
